@@ -1,3 +1,3 @@
-# LRFMixer: Efficient Crack Segmentation via Attention Compression and Frequency Modulation
+# LRFMixer: Efficient Crack Segmentation via Global Modeling and Frequency-Aware Detail Enhancement
 
 The code will be released here.
